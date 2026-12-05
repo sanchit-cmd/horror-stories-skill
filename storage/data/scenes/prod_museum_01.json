@@ -1,0 +1,979 @@
+{
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "scene_number": 1,
+      "stage": "hook",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        1
+      ],
+      "narration_text": "You work the night shift at a museum with seventeen statues.",
+      "visual_description": "Moonlit museum exterior push-in as Security Guard enters; cuts inside grand gallery of 17 pale stone statues.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_01_shot_01",
+          "scene_id": "scene_01",
+          "shot_order": 1,
+          "preset": "museum_exterior",
+          "camera_movement": "aerial_drift",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "rain"
+          ],
+          "vfx_intensity": 0.9,
+          "duration_sec": 2.65
+        },
+        {
+          "shot_id": "scene_01_shot_02",
+          "scene_id": "scene_01",
+          "shot_order": 2,
+          "preset": "museum_gallery_statues",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.65,
+          "duration_sec": 2.55
+        }
+      ],
+      "duration_sec": 5.2,
+      "start_ms": 0,
+      "end_ms": 5200,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_01_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "c8aeea5d619299d8"
+      }
+    },
+    {
+      "scene_id": "scene_02",
+      "scene_number": 2,
+      "stage": "setup",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        2
+      ],
+      "narration_text": "On your first night, the manager gives you three rules.",
+      "visual_description": "Museum Manager in formal blazer & tie hands the Security Guard brass keys and the Three Rules paper under warm foyer lamp.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_02_shot_01",
+          "scene_id": "scene_02",
+          "shot_order": 1,
+          "preset": "museum_manager_handover",
+          "camera_movement": "tight_slide",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.55,
+          "duration_sec": 4.25
+        }
+      ],
+      "duration_sec": 4.25,
+      "start_ms": 5200,
+      "end_ms": 9450,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_02_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "9183c8b9d70796ec"
+      }
+    },
+    {
+      "scene_id": "scene_03",
+      "scene_number": 3,
+      "stage": "setup",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        3,
+        4
+      ],
+      "narration_text": "First: Never count the statues after midnight.",
+      "visual_description": "Rule One: Wall clock strikes 12:00 Midnight in front of rigid gallery statues; Guard avoids counting them.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_03_shot_01",
+          "scene_id": "scene_03",
+          "shot_order": 1,
+          "preset": "museum_midnight_clock",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.65,
+          "duration_sec": 4.45
+        }
+      ],
+      "duration_sec": 4.45,
+      "start_ms": 9450,
+      "end_ms": 13900,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_03_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "b016c02a44f76f92"
+      }
+    },
+    {
+      "scene_id": "scene_04",
+      "scene_number": 4,
+      "stage": "escalation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "narration_text": "Second: If you hear footsteps in Gallery Four, keep walking. The floor is carpeted. Nobody should be there.",
+      "visual_description": "Rule Two: Guard walks down dark crimson-carpeted Gallery Four with flashlight while an indistinct shadow glides at the far end.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_04_shot_01",
+          "scene_id": "scene_04",
+          "shot_order": 1,
+          "preset": "museum_gallery4_corridor",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.65,
+          "duration_sec": 5.0
+        },
+        {
+          "shot_id": "scene_04_shot_02",
+          "scene_id": "scene_04",
+          "shot_order": 2,
+          "preset": "museum_gallery4_corridor",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": true,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.78,
+          "duration_sec": 4.0
+        }
+      ],
+      "duration_sec": 9.0,
+      "start_ms": 13900,
+      "end_ms": 22900,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_04_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "f27a77f6b5bca054"
+      }
+    },
+    {
+      "scene_id": "scene_05",
+      "scene_number": 5,
+      "stage": "escalation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        10,
+        11,
+        12
+      ],
+      "narration_text": "Third: If a display is empty, don't look for what belongs in it.",
+      "visual_description": "Rule Three: Harsh overhead spotlight isolates an empty marble pedestal missing Exhibit #17; Guard steps back.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_05_shot_01",
+          "scene_id": "scene_05",
+          "shot_order": 1,
+          "preset": "museum_empty_plinth",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "dust_embers",
+            "light_flicker"
+          ],
+          "vfx_intensity": 0.7,
+          "duration_sec": 5.85
+        }
+      ],
+      "duration_sec": 5.85,
+      "start_ms": 22900,
+      "end_ms": 28750,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_05_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "7fc7b3912545925d"
+      }
+    },
+    {
+      "scene_id": "scene_06",
+      "scene_number": 6,
+      "stage": "escalation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        13,
+        14,
+        15
+      ],
+      "narration_text": "At 2:46 AM, you hear footsteps behind you. You keep walking.",
+      "visual_description": "At 2:46 AM, footsteps echo right behind the walking Guard; he pauses in dread, refuses to turn, and keeps walking.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_06_shot_01",
+          "scene_id": "scene_06",
+          "shot_order": 1,
+          "preset": "museum_footsteps_246",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.72,
+          "duration_sec": 3.5
+        },
+        {
+          "shot_id": "scene_06_shot_02",
+          "scene_id": "scene_06",
+          "shot_order": 2,
+          "preset": "museum_footsteps_246",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": true,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "camera_shake",
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.8,
+          "duration_sec": 3.25
+        }
+      ],
+      "duration_sec": 6.75,
+      "start_ms": 28750,
+      "end_ms": 35500,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_06_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "50e13ccbbfd49caa"
+      }
+    },
+    {
+      "scene_id": "scene_07",
+      "scene_number": 7,
+      "stage": "revelation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        16,
+        17
+      ],
+      "narration_text": "Then the security monitor shows an empty display. You look up.",
+      "visual_description": "Inside security room bathed in cyan CRT glare, CAM 04 shows an empty pedestal; Guard freezes and looks up.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_07_shot_01",
+          "scene_id": "scene_07",
+          "shot_order": 1,
+          "preset": "museum_security_room",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "cctv_glitch",
+            "light_flicker"
+          ],
+          "vfx_intensity": 0.85,
+          "duration_sec": 5.65
+        }
+      ],
+      "duration_sec": 5.65,
+      "start_ms": 35500,
+      "end_ms": 41150,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_07_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "3c5fd83f749566b7"
+      }
+    },
+    {
+      "scene_id": "scene_08",
+      "scene_number": 8,
+      "stage": "revelation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        18,
+        19,
+        20
+      ],
+      "narration_text": "The statue is standing at the end of the hallway. You blink. It's closer.",
+      "visual_description": "Statue stands far down the hallway -> Guard blinks (black eyelid shutter cut) -> statue jumps twice as close!",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_08_shot_01",
+          "scene_id": "scene_08",
+          "shot_order": 1,
+          "preset": "statue_blink_far",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "light_flicker",
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.78,
+          "duration_sec": 3.45
+        },
+        {
+          "shot_id": "scene_08_shot_02",
+          "scene_id": "scene_08",
+          "shot_order": 2,
+          "preset": "statue_blink_mid",
+          "camera_movement": "tight_slide",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "camera_shake",
+            "red_pulse",
+            "light_flicker"
+          ],
+          "vfx_intensity": 0.85,
+          "duration_sec": 1.85
+        },
+        {
+          "shot_id": "scene_08_shot_03",
+          "scene_id": "scene_08",
+          "shot_order": 3,
+          "preset": "statue_blink_near",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "camera_shake",
+            "red_pulse",
+            "vignette_burn"
+          ],
+          "vfx_intensity": 0.92,
+          "duration_sec": 2.3
+        }
+      ],
+      "duration_sec": 7.6,
+      "start_ms": 41150,
+      "end_ms": 48750,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_08_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "532888a4da2e95b9"
+      }
+    },
+    {
+      "scene_id": "scene_09",
+      "scene_number": 9,
+      "stage": "revelation",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        21,
+        22
+      ],
+      "narration_text": "You run for the exit, but every statue is now facing you.",
+      "visual_description": "Guard sprints toward red EXIT door while every statue turns its stone head in unison; wide reveal shows all facing him.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_09_shot_01",
+          "scene_id": "scene_09",
+          "shot_order": 1,
+          "preset": "museum_escape_run",
+          "camera_movement": "whip_pan_left",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "camera_shake",
+            "red_pulse",
+            "vignette_burn"
+          ],
+          "vfx_intensity": 0.92,
+          "duration_sec": 4.45
+        }
+      ],
+      "duration_sec": 4.45,
+      "start_ms": 48750,
+      "end_ms": 53200,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_09_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "ed1516ed3a7f4327"
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "scene_number": 10,
+      "stage": "ending",
+      "location_id": "museum_main",
+      "narration_segment_numbers": [
+        23,
+        24,
+        25
+      ],
+      "narration_text": "The next morning, the manager counts eighteen statues. One is wearing your uniform.",
+      "visual_description": "Morning sunlight reveals Manager counting 18 statues; silence holds -> disturbing push-in reveals Statue #18 in Guard's uniform -> cut to black.",
+      "character_refs": [
+        "security_guard",
+        "museum_manager",
+        "museum_statues"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "eye_level",
+        "movement": "slow_push_in",
+        "recipe": "one_point_corridor",
+        "focal_point": "",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 3400,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [],
+        "exposure_target": 0.25
+      },
+      "texture": {
+        "surfaces": [],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [],
+        "sound_effect_prompt": "subtle dark train rumble and metallic creak",
+        "sound_effect_duration_sec": 1.6,
+        "sfx_category": "ambience"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_10_shot_01",
+          "scene_id": "scene_10",
+          "shot_order": 1,
+          "preset": "museum_morning_count",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "dust_embers"
+          ],
+          "vfx_intensity": 0.55,
+          "duration_sec": 4.35
+        },
+        {
+          "shot_id": "scene_10_shot_02",
+          "scene_id": "scene_10",
+          "shot_order": 2,
+          "preset": "statue_uniform_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "pause_guard": false,
+          "shadow_glance": false,
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "GALLERY 4",
+          "flicker_heavy": false,
+          "vfx": [
+            "vignette_burn",
+            "red_pulse"
+          ],
+          "vfx_intensity": 0.82,
+          "duration_sec": 2.85
+        }
+      ],
+      "duration_sec": 7.2,
+      "start_ms": 53200,
+      "end_ms": 60400,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/assets/clips/scene_10_v1.mp4",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": "737118bd72a31901"
+      }
+    }
+  ]
+}

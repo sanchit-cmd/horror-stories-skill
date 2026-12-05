@@ -1,0 +1,123 @@
+{
+  "video_id": "HV-001",
+  "idea": {
+    "video_id": "HV-001",
+    "title": "Night Sleeper Train Berth 32",
+    "category": "second_person_immersive",
+    "subgenre": "Second-Person Immersive",
+    "setting": "Night sleeper express train stopped in deep forest at 2:07 AM",
+    "central_mystery": "Why the express train stops in pitch forest darkness twice an hour\u2014and why nobody in Berth 32 answers.",
+    "summary": "You wake up at 2:07 AM inside a silent sleeper train coach stopped in dense woods as someone outside tries the berth latch. (Focus: Night sleeper train berth 32)",
+    "ambience_hint": "train_ambience",
+    "narration_profile": "cinematic_horror"
+  },
+  "hooks": [
+    {
+      "hook_number": 1,
+      "angle": "direct_second_person",
+      "text": "You wake up at 2:07 AM on a sleeper train dead-stopped in the middle of a black forest."
+    },
+    {
+      "hook_number": 2,
+      "angle": "mystery",
+      "text": "You find a folded railway slip tucked beside Berth 32 with one rule: Never open the coach latch before dawn."
+    },
+    {
+      "hook_number": 3,
+      "angle": "danger",
+      "text": "Every window in your train coach shows only motionless pines, except a hooded shadow standing outside Berth 32."
+    },
+    {
+      "hook_number": 4,
+      "angle": "rules",
+      "text": "The night conductor whispered one warning before vanishing: if footsteps pause by your door, slide the brass bolt shut."
+    },
+    {
+      "hook_number": 5,
+      "angle": "unexpected_info",
+      "text": "Your phone clock has been frozen at 2:07 AM for forty minutes while something taps the frosted glass."
+    }
+  ],
+  "hook_eval": {
+    "scores": [
+      {
+        "hook_number": 1,
+        "curiosity": 9,
+        "immediate_impact": 9,
+        "originality": 8,
+        "clarity": 10,
+        "emotional_tension": 8,
+        "retention_potential": 9,
+        "overall_score": 8.83
+      },
+      {
+        "hook_number": 2,
+        "curiosity": 9,
+        "immediate_impact": 9,
+        "originality": 8,
+        "clarity": 10,
+        "emotional_tension": 9,
+        "retention_potential": 9,
+        "overall_score": 9.0
+      },
+      {
+        "hook_number": 3,
+        "curiosity": 9,
+        "immediate_impact": 9,
+        "originality": 8,
+        "clarity": 10,
+        "emotional_tension": 9,
+        "retention_potential": 9,
+        "overall_score": 9.0
+      },
+      {
+        "hook_number": 4,
+        "curiosity": 8,
+        "immediate_impact": 8,
+        "originality": 8,
+        "clarity": 9,
+        "emotional_tension": 8,
+        "retention_potential": 8,
+        "overall_score": 8.17
+      },
+      {
+        "hook_number": 5,
+        "curiosity": 9,
+        "immediate_impact": 9,
+        "originality": 8,
+        "clarity": 10,
+        "emotional_tension": 8,
+        "retention_potential": 9,
+        "overall_score": 8.83
+      }
+    ],
+    "selected_hook_number": 2,
+    "selected_hook_text": "You find a folded railway slip tucked beside Berth 32 with one rule: Never open the coach latch before dawn.",
+    "selection_reason": "Selected hook #2 (mystery) scoring 9.0/10 for immediate Frame-0 tension and atmospheric specificity."
+  },
+  "story": {
+    "video_id": "HV-001",
+    "title": "Night Sleeper Train Berth 32",
+    "hook": "You find a folded railway slip tucked beside Berth 32 with one rule: Never open the coach latch before dawn.",
+    "setup": "Down the narrow aisle, every curtain is drawn and the overhead emergency lamp hums weak amber. Outside the barred window, nothing moves between the tall pines except mist.",
+    "escalation": "At 2:09 AM, slow metal footsteps ring out along the gravel bed below your coach. Your phone screen lights your hoodie in cold blue\u2014zero signal. You step quietly to the steel carriage door and slide the heavy brass bolt shut.",
+    "climax": "Before the latch even settles, pale fingers slap the frosted door glass from the forest side, leaving breath fog where a face should be.",
+    "ending": "Then the interior corridor light drops out, and something already inside Berth 32 whispers: Why did you lock me out?",
+    "word_count": 132,
+    "central_mystery": "Why the express train stops in pitch forest darkness twice an hour\u2014and why nobody in Berth 32 answers.",
+    "main_source_of_fear": "Realizing the locked door did not trap the threat outside\u2014it locked you inside with it.",
+    "escalation_mechanism": "Forest stop -> corridor phone light -> brass latch macro -> frosted window shock reveal.",
+    "final_twist": "The figure knocking outside was distracting you from what sat inside Berth 32."
+  },
+  "quality": {
+    "hook_strength": 9,
+    "suspense": 8,
+    "originality": 9,
+    "story_logic": 8,
+    "ending": 9,
+    "overall_reel_potential": 9,
+    "passed": true,
+    "issues": [],
+    "revision_applied": false
+  }
+}

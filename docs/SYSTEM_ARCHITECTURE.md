@@ -1,0 +1,5 @@
+# Three-Layer System Architecture
+
+1. **Layer 1 (`layers/creative_intelligence.py`):** Translates approved script into `ProductionBible`, Canonical `DirectedNarration`, resolved `AgentMessage` history, and modular `SceneSpec` + `ShotSpec` plans. Performs zero media synthesis.
+2. **Layer 2 (`layers/media_execution.py`):** Renders voice segments (`ElevenLabs` -> `KokoroLocal`), mixes ambience + cached SFX cues (`-14 LUFS`), generates cached silent `1080x1920@30fps` 2.5D vector scene clips (`providers/vector_video.py`), and composes Cream HUD badge + lower-third highlighted captions + master audio through **HyperFrames 0.10.15** (`rendering/hyperframes_renderer.py`).
+3. **Layer 3 (`layers/quality_control.py` & `agents/reviewer.py`):** Runs `ffprobe`, decodes sampled MP4 frames for exposure/black-frame detection (`_read_png_rgb`), measures integrated LUFS (`ebur128`), runs `hyperframes check --safe-zone=reels`, and drives a bounded 3-round targeted regeneration loop (`orchestration/review_loop.py`).

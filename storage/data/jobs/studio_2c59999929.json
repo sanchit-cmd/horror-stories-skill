@@ -1,0 +1,17 @@
+{
+  "job_id": "studio_2c59999929",
+  "production_id": "prod_4eadc0a0",
+  "video_id": "HV-001",
+  "title": "Night Sleeper Train Berth 32",
+  "status": "completed",
+  "video_folder": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32",
+  "script_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/script.md",
+  "final_video_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/output/final.mp4",
+  "review_rounds": 1,
+  "approved_by_qc": true,
+  "review_score": 9.5,
+  "tts_provider_used": "kokoro_local",
+  "storage_backend": "json_and_google_sheets",
+  "sheets_synced": true,
+  "warnings": []
+}

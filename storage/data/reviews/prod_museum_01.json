@@ -1,0 +1,29 @@
+{
+  "reports": [
+    {
+      "production_id": "prod_museum_01",
+      "round_number": 1,
+      "approved": true,
+      "score": 9.5,
+      "metrics": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "duration_sec": 60.4,
+        "has_video_stream": true,
+        "has_audio_stream": true,
+        "sampled_frame_count": 21,
+        "mean_luma": 0.0927,
+        "luma_std": 0.1035,
+        "black_frame_ratio": 0.0,
+        "integrated_lufs": -14.6,
+        "silence_ratio": 0.0,
+        "hyperframes_check_ok": true,
+        "safe_zone_errors": 0
+      },
+      "issues": [],
+      "target_regeneration_scenes": [],
+      "summary": "Approved 9:16 Dark Vector Reel"
+    }
+  ]
+}

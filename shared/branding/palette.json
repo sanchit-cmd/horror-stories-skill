@@ -1,0 +1,24 @@
+{
+  "brand": "Horror Videos (9:16 Stylized 2.5D Dark Vector Reels)",
+  "palette": {
+    "void_canvas": "#070A12",
+    "midnight_slate": "#0E1526",
+    "fog_steel": "#182236",
+    "hoodie_amber": "#DDA330",
+    "tungsten_glow": "#F5B942",
+    "phone_cyan": "#7AC7FF",
+    "moon_haze": "#DCE9F8",
+    "crimson_accent": "#D92B2B",
+    "off_white_ink": "#F4F1EA",
+    "cream_hud_bg": "#F2ECE0"
+  },
+  "safe_zone_9x16": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "hud_top_px": 270,
+    "hud_left_px": 72,
+    "caption_top_px": 1280,
+    "caption_max_bottom_px": 1500
+  }
+}

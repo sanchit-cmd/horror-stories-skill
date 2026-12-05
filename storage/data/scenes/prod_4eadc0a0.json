@@ -1,0 +1,806 @@
+{
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "scene_number": 1,
+      "stage": "hook",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        1
+      ],
+      "narration_text": "You find a folded railway slip tucked beside Berth 32 with one rule: Never open the coach latch before dawn.",
+      "visual_description": "train_forest_aerial: You find a folded railway slip tucked beside Berth 32 with one rule: Never open the coach latch before dawn.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "wide",
+        "angle": "high_diagonal",
+        "movement": "aerial_drift",
+        "recipe": "train_forest_aerial",
+        "focal_point": "lit carriage in forest",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "heavy brass door latch sliding and locking metallic click",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "latch"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_01_shot_01",
+          "scene_id": "scene_01",
+          "shot_order": 1,
+          "preset": "train_forest_aerial",
+          "camera_movement": "aerial_drift",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "phone_hold",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 4.65
+        },
+        {
+          "shot_id": "scene_01_shot_02",
+          "scene_id": "scene_01",
+          "shot_order": 2,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "stick",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "walk_away",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.96
+        }
+      ],
+      "duration_sec": 8.613,
+      "start_ms": 0,
+      "end_ms": 8613,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_02",
+      "scene_number": 2,
+      "stage": "setup",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        2
+      ],
+      "narration_text": "Down the narrow aisle, every curtain is drawn and the overhead emergency lamp hums weak amber.",
+      "visual_description": "train_corridor_berth: Down the narrow aisle, every curtain is drawn and the overhead emergency lamp hums weak amber.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "one_point_perspective",
+        "movement": "corridor_push",
+        "recipe": "train_corridor_berth",
+        "focal_point": "corridor doorway",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "deep dark horror sub bass dread swell and metallic creak",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "sting"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_02_shot_01",
+          "scene_id": "scene_02",
+          "shot_order": 1,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "stick",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "walk_away",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.99
+        },
+        {
+          "shot_id": "scene_02_shot_02",
+          "scene_id": "scene_02",
+          "shot_order": 2,
+          "preset": "train_latch_macro",
+          "camera_movement": "tight_slide",
+          "key_light_side": "left",
+          "character_style": "stick",
+          "pov_hands": true,
+          "speech_bubble": "",
+          "protagonist_acting": "walk_away",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.39
+        }
+      ],
+      "duration_sec": 7.384,
+      "start_ms": 8613,
+      "end_ms": 15997,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_03",
+      "scene_number": 3,
+      "stage": "setup",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        3
+      ],
+      "narration_text": "Outside the barred window, nothing moves between the tall pines except mist.",
+      "visual_description": "train_corridor_berth: Outside the barred window, nothing moves between the tall pines except mist.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "one_point_perspective",
+        "movement": "corridor_push",
+        "recipe": "train_corridor_berth",
+        "focal_point": "corridor doorway",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "deep dark horror sub bass dread swell and metallic creak",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "sting"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_03_shot_01",
+          "scene_id": "scene_03",
+          "shot_order": 1,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "stick",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "walk_away",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.02
+        },
+        {
+          "shot_id": "scene_03_shot_02",
+          "scene_id": "scene_03",
+          "shot_order": 2,
+          "preset": "train_latch_macro",
+          "camera_movement": "tight_slide",
+          "key_light_side": "left",
+          "character_style": "stick",
+          "pov_hands": true,
+          "speech_bubble": "",
+          "protagonist_acting": "walk_away",
+          "protagonist_expr": "uneasy",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 2.57
+        }
+      ],
+      "duration_sec": 5.593,
+      "start_ms": 15997,
+      "end_ms": 21590,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_04",
+      "scene_number": 4,
+      "stage": "escalation",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        4
+      ],
+      "narration_text": "At 2:09 AM, slow metal footsteps ring out along the gravel bed below your coach.",
+      "visual_description": "train_corridor_berth: At 2:09 AM, slow metal footsteps ring out along the gravel bed below your coach.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "one_point_perspective",
+        "movement": "corridor_push",
+        "recipe": "train_corridor_berth",
+        "focal_point": "corridor doorway",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "slow cautious footsteps in dark empty metal corridor",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "footsteps"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_04_shot_01",
+          "scene_id": "scene_04",
+          "shot_order": 1,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.67
+        },
+        {
+          "shot_id": "scene_04_shot_02",
+          "scene_id": "scene_04",
+          "shot_order": 2,
+          "preset": "mirror_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.12
+        }
+      ],
+      "duration_sec": 6.789,
+      "start_ms": 21590,
+      "end_ms": 28379,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_05",
+      "scene_number": 5,
+      "stage": "escalation",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        5
+      ],
+      "narration_text": "Your phone screen lights your hoodie in cold blue\u2014zero signal.",
+      "visual_description": "train_corridor_berth: Your phone screen lights your hoodie in cold blue\u2014zero signal.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "one_point_perspective",
+        "movement": "corridor_push",
+        "recipe": "train_corridor_berth",
+        "focal_point": "corridor doorway",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "deep dark horror sub bass dread swell and metallic creak",
+        "sound_effect_duration_sec": 2.09,
+        "sfx_category": "sting"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_05_shot_01",
+          "scene_id": "scene_05",
+          "shot_order": 1,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 2.51
+        },
+        {
+          "shot_id": "scene_05_shot_02",
+          "scene_id": "scene_05",
+          "shot_order": 2,
+          "preset": "mirror_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 2.14
+        }
+      ],
+      "duration_sec": 4.646,
+      "start_ms": 28379,
+      "end_ms": 33025,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_06",
+      "scene_number": 6,
+      "stage": "escalation",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        6
+      ],
+      "narration_text": "You step quietly to the steel carriage door and slide the heavy brass bolt shut.",
+      "visual_description": "train_corridor_berth: You step quietly to the steel carriage door and slide the heavy brass bolt shut.",
+      "character_refs": [
+        "protagonist"
+      ],
+      "camera": {
+        "shot_size": "medium",
+        "angle": "one_point_perspective",
+        "movement": "corridor_push",
+        "recipe": "train_corridor_berth",
+        "focal_point": "corridor doorway",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 4200,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "moonlight_haze",
+          "phone_cyan_glow"
+        ],
+        "exposure_target": 0.28
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "heavy brass door latch sliding and locking metallic click",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "latch"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_06_shot_01",
+          "scene_id": "scene_06",
+          "shot_order": 1,
+          "preset": "train_corridor_berth",
+          "camera_movement": "corridor_push",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.75
+        },
+        {
+          "shot_id": "scene_06_shot_02",
+          "scene_id": "scene_06",
+          "shot_order": 2,
+          "preset": "mirror_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "look_back",
+          "protagonist_expr": "scared",
+          "entity_at_door": false,
+          "eye_glow_alpha": 0.0,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": false,
+          "duration_sec": 3.2
+        }
+      ],
+      "duration_sec": 6.949,
+      "start_ms": 33025,
+      "end_ms": 39974,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_07",
+      "scene_number": 7,
+      "stage": "revelation",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        7
+      ],
+      "narration_text": "Before the latch even settles, pale fingers slap the frosted door glass from the forest side, leaving breath fog where a face should be.",
+      "visual_description": "train_door_reveal: Before the latch even settles, pale fingers slap the frosted door glass from the forest side, leaving breath fog where a face should be.",
+      "character_refs": [
+        "protagonist",
+        "entity"
+      ],
+      "camera": {
+        "shot_size": "close_up",
+        "angle": "low_dread",
+        "movement": "slow_push_in",
+        "recipe": "train_door_reveal",
+        "focal_point": "mirror eyes or doorway reveal",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 2800,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "amber_lamp",
+          "crimson_door_bleed"
+        ],
+        "exposure_target": 0.22
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "heavy brass door latch sliding and locking metallic click",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "latch"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_07_shot_01",
+          "scene_id": "scene_07",
+          "shot_order": 1,
+          "preset": "dread_symbol",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "shocked",
+          "protagonist_expr": "shocked",
+          "entity_at_door": true,
+          "eye_glow_alpha": 0.35,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": true,
+          "duration_sec": 6.94
+        },
+        {
+          "shot_id": "scene_07_shot_02",
+          "scene_id": "scene_07",
+          "shot_order": 2,
+          "preset": "train_door_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "shocked",
+          "protagonist_expr": "shocked",
+          "entity_at_door": true,
+          "eye_glow_alpha": 0.35,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": true,
+          "duration_sec": 5.91
+        }
+      ],
+      "duration_sec": 12.853,
+      "start_ms": 39974,
+      "end_ms": 52827,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    },
+    {
+      "scene_id": "scene_08",
+      "scene_number": 8,
+      "stage": "ending",
+      "location_id": "loc_primary",
+      "narration_segment_numbers": [
+        8
+      ],
+      "narration_text": "Then the interior corridor light drops out, and something already inside Berth 32 whispers: Why did you lock me out?",
+      "visual_description": "train_door_reveal: Then the interior corridor light drops out, and something already inside Berth 32 whispers: Why did you lock me out?",
+      "character_refs": [
+        "protagonist",
+        "entity"
+      ],
+      "camera": {
+        "shot_size": "close_up",
+        "angle": "low_dread",
+        "movement": "slow_push_in",
+        "recipe": "train_door_reveal",
+        "focal_point": "mirror eyes or doorway reveal",
+        "static_asset_compatible": true
+      },
+      "lighting": {
+        "key_light_side": "left",
+        "color_temperature_k": 2800,
+        "shadow_depth": "deep_obsidian",
+        "practical_sources": [
+          "amber_lamp",
+          "crimson_door_bleed"
+        ],
+        "exposure_target": 0.22
+      },
+      "texture": {
+        "surfaces": [
+          "brushed_dark_steel",
+          "frosted_bar_glass",
+          "mist_forest_silhouette"
+        ],
+        "wear_and_aging": "muted matte slate with subtle atmospheric mist",
+        "grain_level": "subtle_35mm"
+      },
+      "effects": {
+        "visual_effects": [
+          "drifting_dust_motes",
+          "radial_light_bloom"
+        ],
+        "sound_effect_prompt": "heavy brass door latch sliding and locking metallic click",
+        "sound_effect_duration_sec": 2.2,
+        "sfx_category": "latch"
+      },
+      "shots": [
+        {
+          "shot_id": "scene_08_shot_01",
+          "scene_id": "scene_08",
+          "shot_order": 1,
+          "preset": "dread_symbol",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "bust_morph",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "shocked",
+          "protagonist_expr": "grin_horror",
+          "entity_at_door": true,
+          "eye_glow_alpha": 0.78,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": true,
+          "duration_sec": 6.14
+        },
+        {
+          "shot_id": "scene_08_shot_02",
+          "scene_id": "scene_08",
+          "shot_order": 2,
+          "preset": "train_door_reveal",
+          "camera_movement": "slow_push_in",
+          "key_light_side": "left",
+          "character_style": "bust_morph",
+          "pov_hands": false,
+          "speech_bubble": "",
+          "protagonist_acting": "shocked",
+          "protagonist_expr": "grin_horror",
+          "entity_at_door": true,
+          "eye_glow_alpha": 0.78,
+          "door_plaque": "BERTH 32",
+          "flicker_heavy": true,
+          "duration_sec": 5.24
+        }
+      ],
+      "duration_sec": 11.376,
+      "start_ms": 52827,
+      "end_ms": 64203,
+      "transition_in": "hard_cut",
+      "transition_out": "hard_cut",
+      "continuity_constraints": [],
+      "assets": {
+        "silent_clip_path": "",
+        "sfx_path": "",
+        "version": 1,
+        "cache_key": ""
+      }
+    }
+  ]
+}

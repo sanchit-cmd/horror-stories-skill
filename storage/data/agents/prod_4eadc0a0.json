@@ -1,0 +1,61 @@
+{
+  "messages": [
+    {
+      "message_id": "msg_5e5d77c9",
+      "round_number": 1,
+      "sending_agent": "reference_style",
+      "receiving_agent": "director",
+      "scene_id": "global",
+      "issue_or_recommendation": "Align palette & IG safe zones to dark-vector-horror-reels skill.",
+      "supporting_context": "",
+      "proposed_change": "Locked 80/20 chiaroscuro tokens + y=268 HUD / y=1300 caption safe margins.",
+      "priority": "medium",
+      "requires_director_approval": true,
+      "approved_by_director": true,
+      "resolution_note": "Director approved dark vector continuity update."
+    },
+    {
+      "message_id": "msg_959ce469",
+      "round_number": 1,
+      "sending_agent": "lighting_director",
+      "receiving_agent": "vector_scene",
+      "scene_id": "scene_07",
+      "issue_or_recommendation": "Climax requires flickering practical & crimson bleed.",
+      "supporting_context": "",
+      "proposed_change": "Enable heavy flicker + crimson glow.",
+      "priority": "medium",
+      "requires_director_approval": true,
+      "approved_by_director": true,
+      "resolution_note": "Director approved dark vector continuity update."
+    },
+    {
+      "message_id": "msg_a9b3d84b",
+      "round_number": 1,
+      "sending_agent": "lighting_director",
+      "receiving_agent": "vector_scene",
+      "scene_id": "scene_08",
+      "issue_or_recommendation": "Climax requires flickering practical & crimson bleed.",
+      "supporting_context": "",
+      "proposed_change": "Enable heavy flicker + crimson glow.",
+      "priority": "medium",
+      "requires_director_approval": true,
+      "approved_by_director": true,
+      "resolution_note": "Director approved dark vector continuity update."
+    }
+  ],
+  "task_ids": {
+    "director": "task_f95748c8",
+    "story_hook": "task_6f1e37b0",
+    "reference_style": "task_cefaea55",
+    "visual_director": "task_b4f8ec94",
+    "vector_scene": "task_4c432f0a",
+    "camera_director": "task_b643d00c",
+    "lighting_director": "task_db9ae662",
+    "texture_environment": "task_5fca8457",
+    "animation_director": "task_3b33d26e",
+    "narration_director": "task_7fd8ddc6",
+    "sound_director": "task_59e1c8d9",
+    "video_editor": "task_b30c040c",
+    "reviewer": "task_d6ae93ca"
+  }
+}

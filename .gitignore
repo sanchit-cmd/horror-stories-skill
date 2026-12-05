@@ -1,0 +1,83 @@
+# Python environments & packages
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+wheels/
+.Python
+pip-wheel-metadata/
+
+# Test, lint & type-check caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Node / HyperFrames / JS packages & scratch renders
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.hyperframes/
+
+# Secrets, keys & local credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+*client_secret*.json
+*token*.json
+
+# Studio caches, scratch renders & heavy media binaries (hosted on Google Drive)
+shared/cache/
+shared/audio/*.wav
+videos/*/work/
+videos/*/assets/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+
+# Local ML/TTS weights & large model binaries
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Logs, backups & temp files
+storage/logs/
+storage/backups/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

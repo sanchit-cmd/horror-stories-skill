@@ -1,0 +1,1282 @@
+[
+  {
+    "cue_id": "cap_0000",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "WORK",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.295
+    ],
+    "start_sec": 0.0,
+    "end_sec": 0.665,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0001",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "NIGHT",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.295
+    ],
+    "start_sec": 0.665,
+    "end_sec": 1.404,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0002",
+    "tokens": [
+      [
+        "SHIFT",
+        "#F4C542"
+      ],
+      [
+        "AT",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.443
+    ],
+    "start_sec": 1.404,
+    "end_sec": 2.068,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0003",
+    "tokens": [
+      [
+        "A",
+        "#F4C542"
+      ],
+      [
+        "MUSEUM",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.148
+    ],
+    "start_sec": 2.068,
+    "end_sec": 2.733,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0004",
+    "tokens": [
+      [
+        "WITH",
+        "#F4C542"
+      ],
+      [
+        "SEVENTEEN",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.369
+    ],
+    "start_sec": 2.733,
+    "end_sec": 3.841,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0005",
+    "tokens": [
+      [
+        "STATUES.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 3.841,
+    "end_sec": 4.58,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0006",
+    "tokens": [
+      [
+        "ON",
+        "#F4C542"
+      ],
+      [
+        "YOUR",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.174
+    ],
+    "start_sec": 5.54,
+    "end_sec": 6.003,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0007",
+    "tokens": [
+      [
+        "FIRST",
+        "#F4C542"
+      ],
+      [
+        "NIGHT,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.347
+    ],
+    "start_sec": 6.003,
+    "end_sec": 6.755,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0008",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "MANAGER",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.231
+    ],
+    "start_sec": 6.755,
+    "end_sec": 7.449,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0009",
+    "tokens": [
+      [
+        "GIVES",
+        "#F4C542"
+      ],
+      [
+        "YOU",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.347
+    ],
+    "start_sec": 7.449,
+    "end_sec": 8.028,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0010",
+    "tokens": [
+      [
+        "THREE",
+        "#F4C542"
+      ],
+      [
+        "RULES.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.347
+    ],
+    "start_sec": 8.028,
+    "end_sec": 8.78,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0011",
+    "tokens": [
+      [
+        "FIRST:",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 9.6,
+    "end_sec": 10.05,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0012",
+    "tokens": [
+      [
+        "NEVER",
+        "#F4C542"
+      ],
+      [
+        "COUNT",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.357
+    ],
+    "start_sec": 10.62,
+    "end_sec": 11.334,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0013",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "STATUES",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.238
+    ],
+    "start_sec": 11.334,
+    "end_sec": 12.048,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0014",
+    "tokens": [
+      [
+        "AFTER",
+        "#F4C542"
+      ],
+      [
+        "MIDNIGHT.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.357
+    ],
+    "start_sec": 12.048,
+    "end_sec": 13.0,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0015",
+    "tokens": [
+      [
+        "SECOND:",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 14.06,
+    "end_sec": 14.45,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0016",
+    "tokens": [
+      [
+        "IF",
+        "#F4C542"
+      ],
+      [
+        "YOU",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.162
+    ],
+    "start_sec": 15.04,
+    "end_sec": 15.418,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0017",
+    "tokens": [
+      [
+        "HEAR",
+        "#F4C542"
+      ],
+      [
+        "FOOTSTEPS",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.27
+    ],
+    "start_sec": 15.418,
+    "end_sec": 16.228,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0018",
+    "tokens": [
+      [
+        "IN",
+        "#F4C542"
+      ],
+      [
+        "GALLERY",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.162
+    ],
+    "start_sec": 16.228,
+    "end_sec": 16.822,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0019",
+    "tokens": [
+      [
+        "FOUR,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 16.822,
+    "end_sec": 17.2,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0020",
+    "tokens": [
+      [
+        "KEEP",
+        "#F4C542"
+      ],
+      [
+        "WALKING.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.2
+    ],
+    "start_sec": 17.56,
+    "end_sec": 18.12,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0021",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "FLOOR",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.198
+    ],
+    "start_sec": 18.98,
+    "end_sec": 19.476,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0022",
+    "tokens": [
+      [
+        "IS",
+        "#F4C542"
+      ],
+      [
+        "CARPETED.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.149
+    ],
+    "start_sec": 19.476,
+    "end_sec": 20.12,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0023",
+    "tokens": [
+      [
+        "NOBODY",
+        "#F4C542"
+      ],
+      [
+        "SHOULD",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.292
+    ],
+    "start_sec": 20.72,
+    "end_sec": 21.303,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0024",
+    "tokens": [
+      [
+        "BE",
+        "#F4C542"
+      ],
+      [
+        "THERE.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.125
+    ],
+    "start_sec": 21.303,
+    "end_sec": 21.72,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0025",
+    "tokens": [
+      [
+        "THIRD:",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 23.36,
+    "end_sec": 23.74,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0026",
+    "tokens": [
+      [
+        "IF",
+        "#F4C542"
+      ],
+      [
+        "A",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.168
+    ],
+    "start_sec": 24.22,
+    "end_sec": 24.5,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0027",
+    "tokens": [
+      [
+        "DISPLAY",
+        "#F4C542"
+      ],
+      [
+        "IS",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.42
+    ],
+    "start_sec": 24.5,
+    "end_sec": 25.078,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0028",
+    "tokens": [
+      [
+        "EMPTY,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 25.078,
+    "end_sec": 25.498,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0029",
+    "tokens": [
+      [
+        "DON'T",
+        "#F4C542"
+      ],
+      [
+        "LOOK",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.227
+    ],
+    "start_sec": 26.08,
+    "end_sec": 26.496,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0030",
+    "tokens": [
+      [
+        "FOR",
+        "#F4C542"
+      ],
+      [
+        "WHAT",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.151
+    ],
+    "start_sec": 26.496,
+    "end_sec": 26.836,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0031",
+    "tokens": [
+      [
+        "BELONGS",
+        "#F4C542"
+      ],
+      [
+        "IN",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.302
+    ],
+    "start_sec": 26.836,
+    "end_sec": 27.251,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0032",
+    "tokens": [
+      [
+        "IT.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 27.251,
+    "end_sec": 27.49,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0033",
+    "tokens": [
+      [
+        "AT",
+        "#F4C542"
+      ],
+      [
+        "2:46",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.291
+    ],
+    "start_sec": 29.06,
+    "end_sec": 29.835,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0034",
+    "tokens": [
+      [
+        "AM,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 29.835,
+    "end_sec": 30.32,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0035",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "HEAR",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.162
+    ],
+    "start_sec": 30.78,
+    "end_sec": 31.146,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0036",
+    "tokens": [
+      [
+        "FOOTSTEPS",
+        "#F4C542"
+      ],
+      [
+        "BEHIND",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.406
+    ],
+    "start_sec": 31.146,
+    "end_sec": 31.836,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0037",
+    "tokens": [
+      [
+        "YOU.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 31.836,
+    "end_sec": 32.116,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0038",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "KEEP",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.152
+    ],
+    "start_sec": 33.5,
+    "end_sec": 33.841,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0039",
+    "tokens": [
+      [
+        "WALKING.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 33.841,
+    "end_sec": 34.22,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0040",
+    "tokens": [
+      [
+        "THEN",
+        "#F4C542"
+      ],
+      [
+        "THE",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.246
+    ],
+    "start_sec": 35.88,
+    "end_sec": 36.323,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0041",
+    "tokens": [
+      [
+        "SECURITY",
+        "#F4C542"
+      ],
+      [
+        "MONITOR",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.443
+    ],
+    "start_sec": 36.323,
+    "end_sec": 37.159,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0042",
+    "tokens": [
+      [
+        "SHOWS",
+        "#F4C542"
+      ],
+      [
+        "AN",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.295
+    ],
+    "start_sec": 37.159,
+    "end_sec": 37.602,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0043",
+    "tokens": [
+      [
+        "EMPTY",
+        "#F4C542"
+      ],
+      [
+        "DISPLAY.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.295
+    ],
+    "start_sec": 37.602,
+    "end_sec": 38.34,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0044",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "LOOK",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.16
+    ],
+    "start_sec": 39.52,
+    "end_sec": 39.88,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0045",
+    "tokens": [
+      [
+        "UP.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 39.88,
+    "end_sec": 40.13,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0046",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "STATUE",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.184
+    ],
+    "start_sec": 41.46,
+    "end_sec": 41.966,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0047",
+    "tokens": [
+      [
+        "IS",
+        "#F4C542"
+      ],
+      [
+        "STANDING",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.138
+    ],
+    "start_sec": 41.966,
+    "end_sec": 42.518,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0048",
+    "tokens": [
+      [
+        "AT",
+        "#F4C542"
+      ],
+      [
+        "THE",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.138
+    ],
+    "start_sec": 42.518,
+    "end_sec": 42.84,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0049",
+    "tokens": [
+      [
+        "END",
+        "#F4C542"
+      ],
+      [
+        "OF",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.184
+    ],
+    "start_sec": 42.84,
+    "end_sec": 43.162,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0050",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "HALLWAY.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.184
+    ],
+    "start_sec": 43.162,
+    "end_sec": 43.76,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0051",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "BLINK.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.145
+    ],
+    "start_sec": 44.88,
+    "end_sec": 45.28,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0052",
+    "tokens": [
+      [
+        "IT'S",
+        "#F4C542"
+      ],
+      [
+        "CLOSER.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.215
+    ],
+    "start_sec": 46.96,
+    "end_sec": 47.52,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0053",
+    "tokens": [
+      [
+        "YOU",
+        "#F4C542"
+      ],
+      [
+        "RUN",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.167
+    ],
+    "start_sec": 48.98,
+    "end_sec": 49.314,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0054",
+    "tokens": [
+      [
+        "FOR",
+        "#F4C542"
+      ],
+      [
+        "THE",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.167
+    ],
+    "start_sec": 49.314,
+    "end_sec": 49.648,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0055",
+    "tokens": [
+      [
+        "EXIT,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 49.648,
+    "end_sec": 49.94,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0056",
+    "tokens": [
+      [
+        "BUT",
+        "#F4C542"
+      ],
+      [
+        "EVERY",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.184
+    ],
+    "start_sec": 50.3,
+    "end_sec": 50.759,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0057",
+    "tokens": [
+      [
+        "STATUE",
+        "#F4C542"
+      ],
+      [
+        "IS",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.322
+    ],
+    "start_sec": 50.759,
+    "end_sec": 51.219,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0058",
+    "tokens": [
+      [
+        "NOW",
+        "#F4C542"
+      ],
+      [
+        "FACING",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.184
+    ],
+    "start_sec": 51.219,
+    "end_sec": 51.724,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0059",
+    "tokens": [
+      [
+        "YOU.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 51.724,
+    "end_sec": 52.004,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0060",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "NEXT",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.135
+    ],
+    "start_sec": 53.46,
+    "end_sec": 53.763,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0061",
+    "tokens": [
+      [
+        "MORNING,",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 53.763,
+    "end_sec": 54.1,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0062",
+    "tokens": [
+      [
+        "THE",
+        "#F4C542"
+      ],
+      [
+        "MANAGER",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.234
+    ],
+    "start_sec": 54.46,
+    "end_sec": 55.161,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0063",
+    "tokens": [
+      [
+        "COUNTS",
+        "#F4C542"
+      ],
+      [
+        "EIGHTEEN",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.409
+    ],
+    "start_sec": 55.161,
+    "end_sec": 56.096,
+    "is_emphasis": true
+  },
+  {
+    "cue_id": "cap_0064",
+    "tokens": [
+      [
+        "STATUES.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 56.096,
+    "end_sec": 56.68,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0065",
+    "tokens": [
+      [
+        "ONE",
+        "#F4C542"
+      ],
+      [
+        "IS",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.173
+    ],
+    "start_sec": 58.52,
+    "end_sec": 58.823,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0066",
+    "tokens": [
+      [
+        "WEARING",
+        "#F4C542"
+      ],
+      [
+        "YOUR",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0,
+      0.347
+    ],
+    "start_sec": 58.823,
+    "end_sec": 59.387,
+    "is_emphasis": false
+  },
+  {
+    "cue_id": "cap_0067",
+    "tokens": [
+      [
+        "UNIFORM.",
+        "#F4C542"
+      ]
+    ],
+    "word_offsets": [
+      0.0
+    ],
+    "start_sec": 59.387,
+    "end_sec": 59.82,
+    "is_emphasis": true
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "asset_id": "prod_4eadc0a0_scene_01_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_01",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_01_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_02_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_02",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_02_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_03_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_03",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_03_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_04_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_04",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_04_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_05_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_05",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_05_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_06_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_06",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_06_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_07_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_07",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_07_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    },
+    {
+      "asset_id": "prod_4eadc0a0_scene_08_v1",
+      "production_id": "prod_4eadc0a0",
+      "story_id": "HV-001",
+      "scene_id": "scene_08",
+      "asset_type": "silent_scene_clip",
+      "version": 1,
+      "file_path": "/home/sanchitnigam/Horror Videos/videos/HV-001_night-sleeper-train-berth-32/assets/clips/scene_08_v1.mp4",
+      "provider": "vector_hyperframes_2d",
+      "cached": false
+    }
+  ]
+}

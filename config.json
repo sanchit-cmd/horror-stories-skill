@@ -1,0 +1,99 @@
+{
+  "project_name": "Horror Videos",
+  "style_identity": "dark_vector_horror_reels",
+  "google_drive": {
+    "root_folder_name": "Horror Videos",
+    "root_folder_id": "1BAZKiNwVODeELABwvmCsy3va_qjpldVM",
+    "root_folder_url": "https://drive.google.com/drive/folders/1BAZKiNwVODeELABwvmCsy3va_qjpldVM",
+    "videos_folder_name": "Videos",
+    "videos_folder_id": "1N1njXMwQMpGQnOD3_JCHyYeDA_GmGF2L",
+    "videos_folder_url": "https://drive.google.com/drive/folders/1N1njXMwQMpGQnOD3_JCHyYeDA_GmGF2L",
+    "shared_folder_name": "Shared",
+    "shared_folder_id": "1PsisV9Fn-313Os4ukG36BeqqT8Xic6z1",
+    "shared_folder_url": "https://drive.google.com/drive/folders/1PsisV9Fn-313Os4ukG36BeqqT8Xic6z1"
+  },
+  "google_sheet": {
+    "title": "Horror Videos Tracker",
+    "spreadsheet_id": "1JHQorcAIGBHqpAmnR084y8q76HoH2bgManVk4EiP3s4",
+    "url": "https://docs.google.com/spreadsheets/d/1JHQorcAIGBHqpAmnR084y8q76HoH2bgManVk4EiP3s4/edit",
+    "sheet_name": "Videos",
+    "sheet_id": 0,
+    "tabs": {
+      "Videos": 0,
+      "Stories": 952911531,
+      "Productions": 565970076,
+      "Agents": 1506027489,
+      "Scenes": 439103094,
+      "Assets": 1355529516,
+      "Reviews": 500365666,
+      "Performance": 1768811266
+    },
+    "columns": [
+      "Video ID",
+      "Title",
+      "Topic / Subgenre",
+      "Format",
+      "Status",
+      "Summary",
+      "Duration",
+      "GDrive Video Link",
+      "Cover Photo Link",
+      "Created Date",
+      "Approved Date",
+      "Upload Date",
+      "Notes"
+    ]
+  },
+  "conventions": {
+    "id_prefix": "HV-",
+    "id_padding": 3,
+    "videos_dir": "videos",
+    "shared_dir": "shared",
+    "template_dir": "templates/video-project",
+    "formats": [
+      "Reel (9:16)"
+    ],
+    "statuses": [
+      "Idea",
+      "Scripting",
+      "Generating Assets",
+      "Editing",
+      "Ready for Review",
+      "Approved",
+      "Uploaded",
+      "Archived"
+    ]
+  },
+  "video_specs": {
+    "reel": {
+      "aspect_ratio": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_sec": "35-60",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_lufs": -14,
+      "subtitle_burn_in": true,
+      "safe_zone_top_px": 250,
+      "safe_zone_bottom_px": 400
+    }
+  },
+  "storage": {
+    "backend": "json_and_google_sheets",
+    "local_root": "storage",
+    "database_enabled": false
+  },
+  "narration": {
+    "default_provider": "elevenlabs_with_fallback",
+    "fallback_provider": "kokoro_local",
+    "default_profile": "cinematic_horror",
+    "default_voice": "JBFqnCBsd6RMkjVDRZzb",
+    "fallback_english_voice": "am_onyx",
+    "fallback_hindi_voice": "hm_omega",
+    "sample_rate": 24000,
+    "target_lufs": -14
+  }
+}

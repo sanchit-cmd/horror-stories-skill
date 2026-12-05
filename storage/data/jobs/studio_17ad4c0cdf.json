@@ -1,0 +1,18 @@
+{
+  "job_id": "studio_17ad4c0cdf",
+  "production_id": "prod_museum_01",
+  "video_id": "HV-002",
+  "title": "The Museum Night Shift",
+  "status": "completed",
+  "video_folder": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift",
+  "script_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/script.md",
+  "final_video_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/output/final.mp4",
+  "cover_image_path": "/home/sanchitnigam/Horror Videos/videos/HV-002_the-museum-night-shift/output/cover.jpg",
+  "review_rounds": 1,
+  "approved_by_qc": true,
+  "review_score": 9.5,
+  "tts_provider_used": "user_supplied_audio",
+  "storage_backend": "json_and_google_sheets",
+  "sheets_synced": true,
+  "warnings": []
+}
